@@ -1,0 +1,106 @@
+App Name: QuMail – Secure Email MVP
+
+Objective:
+Build a production-ready secure email platform with quad-level security options (Quantum, Quantum-Aided AES, Post-Quantum Crypto, Standard AES) for sending/receiving emails. Ensure the product is visually readable, dark futuristic themed, and works without glitches.
+
+🎨 UI / Theme Guidelines
+
+Background: Black/Charcoal
+
+Text: White (readable, high contrast)
+
+Accent colors: Neon teal/cyan/blue
+
+Hover effects: On hover, buttons should have grey background + teal text.
+
+Sidebar: Must blend into the same theme (dark background, white text, neon teal hover). No white/light mismatches.
+
+Smooth animations for hover/click.
+
+🖥 Pages & Features
+🔑 Login Page
+
+Dark futuristic theme.
+
+Input fields: Email and Password.
+
+“Login” button with teal hover effect.
+
+On successful login, redirect to Dashboard.
+
+📂 Sidebar Navigation
+
+Items: Inbox, Sent, Compose, Key Manager, Settings.
+
+Styled consistently with theme (no mismatched colors).
+
+Highlight active route with teal glow.
+
+✉️ Inbox Page
+
+List of received encrypted emails (metadata visible, body locked).
+
+Show lock icons for secured messages.
+
+“Select an email” placeholder if none selected.
+
+📤 Sent Page
+
+Display previously sent messages.
+
+Show security level applied (Quantum, Quantum-Aided, PQC, Standard).
+
+📝 Compose Page
+
+Secure email composer.
+
+Fields: To, Subject, Message, Attachments.
+
+Security Level dropdown with 4 levels:
+
+Level 1 – Quantum Secure (OTP)
+
+Level 2 – Quantum-Aided AES
+
+Level 3 – Post-Quantum Crypto (PQC)
+
+Level 4 – Standard AES-256
+
+“Send Quantum Message” button styled in theme.
+
+🔐 Key Manager Page
+
+Show available keys (Quantum OTP, AES Seeds, PQC).
+
+Key metadata: ID, Type, Bit Length, Status.
+
+“Refresh Keys” button.
+
+⚙️ Settings Page
+
+Profile Info: Name, Email.
+
+Security: Update passphrase (Simulation only).
+
+Styled consistently with rest of app.
+
+⚙️ Technical Stack
+
+Frontend: React / Next.js (dark futuristic theme with consistent styling).
+
+Backend: Python (Flask or FastAPI).
+
+Database: SQLAlchemy ORM or Firebase (developer can choose).
+
+Security:
+
+JWT for session authentication
+
+bcrypt for password hashing
+
+AES-256 for email body encryption
+
+Quantum key integration (simulate KM via REST API)
+
+✅ Deliverable:
+A working, glitch-free, production-ready secure email MVP with the above features, proper login flow, and a theme-consistent sidebar + pages.
